@@ -1,0 +1,5 @@
+google-genai
+httpx
+requests
+schedule
+python-dotenv
